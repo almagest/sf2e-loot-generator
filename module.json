@@ -1,0 +1,48 @@
+{
+  "id": "sf2e-loot-generator",
+  "title": "SF2E Loot Generator",
+  "description": "Create SF2E loot actors and populate new or existing actors with random items from SF2E compendia.",
+  "version": "0.1.0",
+  "url": "https://github.com/almagest/sf2e-loot-generator",
+  "manifest": "https://github.com/almagest/sf2e-loot-generator/releases/latest/download/module.json",
+  "download": "https://github.com/almagest/sf2e-loot-generator/releases/download/0.1.0/sf2e-loot-generator.zip",
+  "readme": "https://github.com/almagest/sf2e-loot-generator/blob/main/README.md",
+  "bugs": "https://github.com/almagest/sf2e-loot-generator/issues",
+  "authors": [
+    {
+      "name": "Almagest"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14.360",
+    "verified": "14.360",
+    "maximum": "14"
+  },
+  "esmodules": [
+    "scripts/main.js",
+    "scripts/loot-generator-form.js"
+  ],
+  "styles": [
+    "styles/loot-generator.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "sf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "1.0.3",
+          "verified": "1.0.3",
+          "maximum": "1"
+        }
+      }
+    ]
+  }
+}
