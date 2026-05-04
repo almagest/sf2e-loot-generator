@@ -36,4 +36,4 @@ Adjust the destination if your Foundry user data path is different.
 ## Compatibility
 
 - Foundry VTT `14.360`, maximum major version `14`.
-- SF2E system `1.0.3`, maximum major version `1`.
+- SF2E system `1.1.1` or newer.
